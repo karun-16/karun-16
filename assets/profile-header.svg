@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Karun Sarma — Software and AI Product Builder</title>
+  <desc id="desc">A dark navy and violet gradient banner with abstract orbital lines and a software engineering identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d1b"/><stop offset=".55" stop-color="#11162d"/><stop offset="1" stop-color="#24154a"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".32"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <circle cx="1010" cy="145" r="270" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" opacity=".48"><ellipse cx="1010" cy="150" rx="230" ry="86" transform="rotate(-28 1010 150)" stroke-width="1.5"/><ellipse cx="1010" cy="150" rx="180" ry="120" transform="rotate(32 1010 150)" stroke-width="1.2"/><ellipse cx="1010" cy="150" rx="130" ry="170" transform="rotate(68 1010 150)" stroke-width="1"/><path d="M825 250 L1160 45" stroke-width="1" opacity=".5"/></g>
+  <g fill="#c4b5fd"><circle cx="1112" cy="70" r="4"/><circle cx="876" cy="230" r="3"/><circle cx="1030" cy="265" r="2.5"/></g>
+  <rect x="72" y="65" width="54" height="3" rx="2" fill="url(#accent)"/>
+  <text x="72" y="105" fill="#a5b4fc" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4">SOFTWARE • AI • PRODUCT BUILDING</text>
+  <text x="68" y="181" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Karun Sarma</text>
+  <text x="73" y="226" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="23">Computer Science Undergraduate  /  Product Builder</text>
+  <text x="73" y="270" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">BUILDING USEFUL THINGS, ONE ITERATION AT A TIME.</text>
+  <path d="M72 292 H1128" stroke="#64748b" opacity=".22"/>
+</svg>
