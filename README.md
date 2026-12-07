@@ -1,90 +1,160 @@
 <div align="center">
+  <img src="assets/profile-header.svg" alt="M Karunya Sarma — Software & AI Product Builder" width="100%" />
+  <br />
 
-<img src="assets/profile-header.svg" alt="Karun Sarma — Software, AI and Product Building" width="100%" />
+  [![GitHub](https://img.shields.io/badge/GitHub-karun--16-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karun-16)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mkarunya)
+  [![EnclaveEdge](https://img.shields.io/badge/EnclaveEdge-Explore-6D5DFB?style=for-the-badge)](https://enclaveedge.onrender.app/)
 
-<p>
-  <a href="https://github.com/karun-16"><img src="https://img.shields.io/badge/GitHub-karun--16-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/mkarunya"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sarma.karunya@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://enclaveedge.onrender.app/"><img src="https://img.shields.io/badge/EnclaveEdge-Explore-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="EnclaveEdge" /></a>
-</p>
+  **B.Tech Computer Science · Mohan Babu University · 2028**
 
-**Computer Science Undergraduate · Product Builder · Founder at EnclaveEdge**
+  **Founder at EnclaveEdge Technologies**
 
-*Building useful software, AI-powered experiences, and practical products.*
-
+  *I build practical software products, full-stack applications, and AI-powered experiences — from idea to implementation.*
 </div>
 
 ---
 
 ## About
 
-I'm pursuing a **B.Tech in Computer Science at Mohan Babu University (2028)**. I enjoy taking practical problems from idea to implementation — designing the experience, building the backend, integrating AI where it adds value, and refining the product through iteration.
+I'm a Computer Science undergraduate and software product builder interested in turning practical problems into useful digital products. My work spans full-stack development, AI-powered applications, data-driven tools, and cross-platform experiences.
 
-My work spans full-stack applications, AI-assisted systems, APIs, and cross-platform products.
+## Selected Projects
 
-## Featured projects
+### [RestroAI](https://github.com/karun-16/ResAI)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/karun-16/ResAI">RestroAI</a></h3>
-      <p>Multi-tenant AI assistant infrastructure for restaurants, combining structured query handling, knowledge-grounded retrieval, and an embeddable website chatbot.</p>
-      <p><strong>Stack:</strong> Next.js · TypeScript · FastAPI · Gemini · ChromaDB</p>
-      <a href="https://restroai-drab.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Visit-2EA44F?style=flat-square" alt="RestroAI live demo" /></a>
-      <a href="https://github.com/karun-16/ResAI"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="RestroAI source code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/karun-16/Helpzy">HELPZY</a></h3>
-      <p>A local-services marketplace built around a shared cross-platform app, API, and database foundation.</p>
-      <p><strong>Stack:</strong> Expo · React Native · NestJS · PostgreSQL · Prisma</p>
-      <a href="https://github.com/karun-16/Helpzy"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="HELPZY source code" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/karun-16/offiqshare">OffiqShare</a></h3>
-      <p>Peer-to-peer file sharing using WebRTC data channels, session-based device pairing, and a Windows desktop client.</p>
-      <p><strong>Stack:</strong> JavaScript · Node.js · WebRTC · Tauri</p>
-      <a href="https://offiqshare.onrender.com/"><img src="https://img.shields.io/badge/Live_App-Visit-2EA44F?style=flat-square" alt="OffiqShare live app" /></a>
-      <a href="https://github.com/karun-16/offiqshare"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="OffiqShare source code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/karun-16/OffiqSave">OffiqSave</a></h3>
-      <p>A media extraction and conversion application with platform-specific extractors, format selection, and an FFmpeg processing pipeline.</p>
-      <p><strong>Stack:</strong> Next.js · TypeScript · Express · FFmpeg · yt-dlp</p>
-      <a href="https://offiqsave.onrender.com/"><img src="https://img.shields.io/badge/Live_App-Visit-2EA44F?style=flat-square" alt="OffiqSave live app" /></a>
-      <a href="https://github.com/karun-16/OffiqSave"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github" alt="OffiqSave source code" /></a>
-    </td>
-  </tr>
-</table>
+A multi-tenant AI platform for restaurants, combining restaurant-specific knowledge, structured query handling, retrieval-augmented generation, and an embeddable customer chatbot.
 
-## EnclaveEdge
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square)
 
-I'm building software products under **EnclaveEdge Technologies**, with an interest in thoughtful product design, reliable engineering, and applied AI for everyday workflows.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2EA44F?style=flat-square)](https://restroai-drab.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/ResAI)
 
-[Explore EnclaveEdge](https://enclaveedge.onrender.app/)
+### [OffiqShare](https://github.com/karun-16/offiqshare)
 
-## Technologies
+A browser-based peer-to-peer file-sharing application using WebRTC data channels, QR and session-code pairing, transfer approvals, and a Windows desktop client.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
+
+[![Live App](https://img.shields.io/badge/Live_App-Visit-2EA44F?style=flat-square)](https://offiqshare.onrender.com/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/offiqshare)
+
+### [Attendly](https://github.com/karun-16/attendly)
+
+A privacy-focused attendance calculator and semester planner for calculating attendance, safe skip capacity, and date-wise academic schedules from timetables and calendars.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/attendly)
+
+### [Sales Forecasting Analytics](https://github.com/karun-16/SalesForecasting_Karunya)
+
+A retail analytics platform for sales forecasting, product segmentation, anomaly detection, model comparison, and interactive business dashboards.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-2EA44F?style=flat-square)](https://salesforecasting-karunya.streamlit.app/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/SalesForecasting_Karunya)
+
+### [HELPZY](https://github.com/karun-16/Helpzy)
+
+A local-services marketplace built as a cross-platform application foundation, with an Expo frontend, NestJS API, shared packages, and PostgreSQL database.
+
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/Helpzy)
+
+### [OffiqSave](https://github.com/karun-16/OffiqSave)
+
+A media downloader and conversion application with platform extractors, gallery support, quality selection, and an FFmpeg-based processing pipeline.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
+[![Live App](https://img.shields.io/badge/Live_App-Visit-2EA44F?style=flat-square)](https://offiqsave.onrender.com/)
+[![Source](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/karun-16/OffiqSave)
+
+## Technical Skills
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**AI & Machine Learning**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+## EnclaveEdge Technologies
+
+I'm the founder of **EnclaveEdge Technologies**, where I work on building practical software products and exploring how thoughtful engineering and applied AI can solve everyday problems.
+
+[Visit EnclaveEdge](https://enclaveedge.onrender.app/)
+
+## GitHub Activity
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,nodejs,fastapi,nestjs,postgres,git,github,tailwind&perline=6" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, NestJS, PostgreSQL, Git, GitHub and Tailwind CSS" />
+  <img src="https://github-readme-stats.vercel.app/api?username=karun-16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karun-16&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+  <br />
+  <a href="https://github.com/karun-16?tab=repositories">Explore my repositories</a>
 </div>
-
-<p align="center">Also worked with: Google Gemini · Ollama · LangChain · ChromaDB · WebRTC · Tauri · FFmpeg</p>
-
-## GitHub at a glance
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karun-16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics for karun-16" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karun-16&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages" />
-</div>
-
-<p align="center">
-<a href="https://github.com/karun-16?tab=repositories">Explore my repositories</a> ·
-<a href="https://github.com/karun-16">Visit my GitHub profile</a>
-</p>
 
 ---
 
-<div align="center">*Open to learning, building, and collaborating.*</div>
+<div align="center">
+  *Always interested in building useful products, learning through implementation, and collaborating on meaningful ideas.*
+</div>
