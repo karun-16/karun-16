@@ -4,7 +4,7 @@
 
 <br />
 
-[GitHub](https://github.com/karun-16) · [LinkedIn](https://www.linkedin.com/in/mkarunya) · [EnclaveEdge](https://enclaveedge.onrender.app/)
+[GitHub](https://github.com/karun-16) · [LinkedIn](https://www.linkedin.com/in/mkarunya) · [EnclaveEdge](https://enclaveedge.netlify.app/)
 
 **B.Tech Computer Science · Mohan Babu University · 2028**
 
