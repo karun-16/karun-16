@@ -16,7 +16,7 @@
 
 I build practical software products, full-stack applications, and AI-powered experiences — taking ideas from problem definition through implementation.
 
-Currently building at **[EnclaveEdge Technologies](https://enclaveedge.onrender.app/)**, with interests across product engineering, applied AI, and developer-focused tools.
+Currently building at **[EnclaveEdge Technologies]https://enclaveedge.netlify.app/)**, with interests across product engineering, applied AI, and developer-focused tools.
 
 ## Selected Projects
 
